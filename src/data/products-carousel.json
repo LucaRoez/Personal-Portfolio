@@ -1,9 +1,9 @@
 [
     {
-        "title": "",
-        "body": "",
-        "btn": "",
-        "previewUrl": "",
-        "url": ""   
+        "title": "Norden — Diseño y organización del hogar",
+        "body": "Proyecto de comercio electrónico desarrollado con React, enfocado en combinar diseño minimalista, organización de productos y una experiencia de navegación intuitiva. Incluye un catálogo estructurado por categorías, fichas de productos y componentes reutilizables, con especial atención a la arquitectura frontend, la gestión de datos y la adaptabilidad a distintos dispositivos.",
+        "btn": "Ver proyecto",
+        "previewUrl": "https://norden-ecommerce.luca-ezequiel-rodriguez.workers.dev/",
+        "url": "https://norden-ecommerce.luca-ezequiel-rodriguez.workers.dev/"   
     }
 ]

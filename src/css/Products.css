@@ -33,9 +33,11 @@
   padding: 5rem 12%;
   background: linear-gradient(
     90deg,
-    rgb(15 23 42 / 95%) 0%,
-    rgb(15 23 42 / 75%) 45%,
-    rgb(15 23 42 / 10%) 100%
+    rgb(15 23 42 / 90%) 0%,
+    rgb(15 23 42 / 80%) 40%,
+    rgb(15 23 42 / 40%) 80%,
+    rgb(15 23 42 / 20%) 90%,
+    rgb(15 23 42 / 0%) 100%
   );
   pointer-events: none;
 }

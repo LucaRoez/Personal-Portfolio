@@ -1,4 +1,3 @@
-import useState from 'react';
 import CarouselModule from "react-multi-carousel";
 import products from "../data/products-carousel.json";
 import "../css/Products.css";

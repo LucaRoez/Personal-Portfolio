@@ -53,7 +53,7 @@ export const Services = ({ onWhatsAppContact  }) => {
           <Col xs={12} xl={9} className="last-service-message p-4 mt-4 rounded-4">
             <h3>¿No sabés qué solución necesitás?</h3>
             <p>Contame qué querés mejorar en tu negocio y evaluamos las opciones.</p>
-            <button className="p-2 px-3 rounded-2">Consultar mi proyecto <ArrowUpRight size={10} className="mb-1" /></button>
+            <button className="p-2 px-3 rounded-2">Consultar por mi proyecto <ArrowUpRight size={10} className="mb-1" /></button>
           </Col>
         </Row>
       </Container>

@@ -80,7 +80,7 @@ export const Banner = () => {
     const Carousel = CarouselModule.default; // parche de error de importación desconocido
 
     return (
-        <section id="home" className="p-3 pt-0 mt-1">
+        <section id="home" className="p-0">
             <Container fluid>
                 <Row className="my-3 mt-0">
                     <Col id="first-col" className=" rounded-3 d-flex flex-column">
@@ -101,7 +101,7 @@ export const Banner = () => {
                     <Col id="second-col" xl={6}>
                         <Carousel responsive={responsive}
                             infinite={true}
-                            autoPlay={true} autoPlaySpeed={5000}
+                            autoPlay={false} autoPlaySpeed={15000}
                             swipeable={true}
                             draggable={true}
                             className="services-carousel"
