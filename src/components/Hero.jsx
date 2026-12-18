@@ -40,13 +40,14 @@ export const Hero = () => {
         <img className="hero__portrait" src={heroPhoto} alt="Retrato de Luca Rodríguez" />
 
         <div className="hero__copy">
-          <h1 className="hero__headline">
+          <h2 className="hero__headline">
             <span className="hero__lead">Hacé crecer tu negocio con</span>
-            <span className="hero__typed-line" aria-live="off">
+            <span className="visually-hidden"> soluciones digitales</span>
+            <span className="hero__typed-line" aria-hidden="true">
               <span className="hero__typed-text">{text}</span>
               <span className="hero__cursor" aria-hidden="true">_</span>
             </span>
-          </h1>
+          </h2>
           <div className="hero__actions">
             <a className="hero__cta" href="#contacto">
               <span className="hero__cta-label">Solicitar presupuesto</span>

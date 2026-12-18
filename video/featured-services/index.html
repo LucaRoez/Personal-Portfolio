@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Servicios digitales · Luca Rodríguez</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; width: 1280px; height: 720px; overflow: hidden; }
+    body { background: #080326; color: #f8fafc; font-family: Inter, Arial, sans-serif; }
+    #root { position: relative; width: 1280px; height: 720px; overflow: hidden; background: #080326; }
+    .grid { position: absolute; inset: 0; opacity: .19; background-image: linear-gradient(#426299 1px, transparent 1px), linear-gradient(90deg, #426299 1px, transparent 1px); background-size: 48px 48px; }
+    .glow { position: absolute; width: 680px; height: 680px; right: -70px; top: 15px; background: radial-gradient(circle, #123b84 0%, #102252 32%, transparent 70%); opacity: .75; }
+    .scene { position: absolute; inset: 0; overflow: hidden; }
+    .brand { position: absolute; left: 72px; top: 54px; display: flex; align-items: center; gap: 13px; color: #99bff2; font-size: 17px; font-weight: 700; letter-spacing: 2px; }
+    .brand-mark { display: grid; place-items: center; width: 40px; height: 40px; border: 2px solid #076df2; color: #f8fafc; font-size: 17px; letter-spacing: -1px; }
+    .copy { position: absolute; left: 72px; top: 184px; width: 610px; }
+    .category { margin: 0 0 20px; color: #c4f2cb; font-size: 18px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; }
+    h1 { margin: 0 0 22px; color: #fff; font-size: 57px; line-height: 1.06; letter-spacing: -2.4px; font-weight: 700; }
+    .description { margin: 0; max-width: 580px; color: #dce7f7; font-size: 26px; line-height: 1.4; }
+    .action { display: inline-flex; align-items: center; gap: 12px; margin-top: 28px; color: #99bff2; font-size: 19px; font-weight: 700; }
+    .action::before { content: ''; display: block; width: 34px; height: 3px; background: #076df2; }
+    .art { position: absolute; right: 48px; top: 125px; width: 490px; height: 490px; }
+    .art svg { display: block; width: 100%; height: 100%; overflow: visible; }
+    .ring { fill: none; stroke: #335d9b; stroke-width: 2; }
+    .panel { fill: #111d42; stroke: #99bff2; stroke-width: 3; }
+    .blue { fill: #076df2; }
+    .mint { fill: #c4f2cb; }
+    .line { fill: none; stroke: #99bff2; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+    .draw { fill: none; stroke: #c4f2cb; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 100 100; }
+    .index { position: absolute; left: 72px; bottom: 39px; color: #99bff2; font-size: 17px; letter-spacing: 2px; font-weight: 700; }
+    .progress { position: absolute; bottom: 0; left: 0; height: 5px; width: 100%; background: #076df2; transform-origin: left center; z-index: 10; }
+    .closing-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .closing-shade { position: absolute; inset: 0; background: linear-gradient(90deg, #080326 0%, rgba(8,3,38,.95) 24%, rgba(8,3,38,.55) 40%, transparent 62%); }
+    .closing .copy { top: 220px; width: 470px; }
+    .closing h1 { font-size: 58px; }
+    .closing .description { font-size: 27px; }
+  </style>
+</head>
+<body>
+  <main id="root" data-composition-id="featured-services" data-start="0" data-duration="27.5" data-width="1280" data-height="720" data-fps="30">
+    <div class="grid"></div><div class="glow"></div>
+
+    <section id="presence" class="clip scene" data-start="0" data-duration="5.5" data-track-index="1">
+      <div class="brand"><span class="brand-mark">LR</span> LUCA RODRÍGUEZ</div>
+      <div class="copy">
+        <p class="category">Presencia digital</p><h1>Que te encuentren cuando te necesitan.</h1>
+        <p class="description">Optimizá tu perfil de Google para destacar en búsquedas locales y facilitar el contacto.</p>
+        <div class="action">Mejorar mi presencia en Google</div>
+      </div>
+      <div class="art"><svg viewBox="0 0 500 500" aria-hidden="true">
+        <g class="orbit"><circle class="ring" cx="250" cy="250" r="210" stroke-dasharray="5 15"/><circle class="ring" cx="250" cy="250" r="175"/></g>
+        <g class="part"><path class="panel" d="M75 167 L178 126 286 169 418 121 418 334 286 384 178 342 75 382 Z"/><path class="line" d="M178 126 V342 M286 169 V384 M95 250 L178 219 286 263 396 221" opacity=".6"/></g>
+        <g class="pin"><path class="blue" d="M250 65 C206 65 174 98 174 139 C174 195 250 264 250 264 S326 195 326 139 C326 98 294 65 250 65Z"/><circle cx="250" cy="140" r="27" fill="#080326"/></g>
+        <path class="draw" pathLength="100" d="M102 320 L178 285 245 311 361 255"/>
+      </svg></div>
+      <div class="index">01 / 04</div>
+    </section>
+
+    <section id="web" class="clip scene" data-start="5.5" data-duration="5.5" data-track-index="1">
+      <div class="brand"><span class="brand-mark">LR</span> LUCA RODRÍGUEZ</div>
+      <div class="copy">
+        <p class="category">Desarrollo web</p><h1>Convertí visitas en consultas.</h1>
+        <p class="description">Una web clara y adaptada al celular presenta tu negocio y guía a cada visitante hacia el contacto.</p>
+        <div class="action">Crear mi web comercial</div>
+      </div>
+      <div class="art"><svg viewBox="0 0 500 500" aria-hidden="true">
+        <g class="orbit"><circle class="ring" cx="250" cy="250" r="210" stroke-dasharray="5 15"/><circle class="ring" cx="250" cy="250" r="175"/></g>
+        <g class="part"><rect class="panel" x="53" y="100" width="350" height="265" rx="14"/><path class="line" d="M53 151 H403"/><circle class="mint" cx="78" cy="126" r="6"/><circle class="blue" cx="98" cy="126" r="6"/><circle fill="#99bff2" cx="118" cy="126" r="6"/></g>
+        <g class="part"><rect fill="#183763" x="83" y="178" width="181" height="93" rx="8"/><path class="line" d="M84 299 H235 M84 321 H196"/></g>
+        <path class="draw" pathLength="100" d="M103 247 L144 224 178 236 235 195"/>
+        <g class="pin"><rect class="panel" x="311" y="219" width="124" height="228" rx="20"/><rect fill="#183763" x="325" y="245" width="96" height="154" rx="7"/><path class="line" d="M345 420 H400"/></g>
+      </svg></div>
+      <div class="index">02 / 04</div>
+    </section>
+
+    <section id="channels" class="clip scene" data-start="11" data-duration="5.5" data-track-index="1">
+      <div class="brand"><span class="brand-mark">LR</span> LUCA RODRÍGUEZ</div>
+      <div class="copy">
+        <p class="category">Canales comerciales</p><h1>Simplificá el camino hasta el contacto.</h1>
+        <p class="description">Conectá WhatsApp, catálogos y formularios para que tus clientes consulten o pidan presupuesto.</p>
+        <div class="action">Ordenar mis canales</div>
+      </div>
+      <div class="art"><svg viewBox="0 0 500 500" aria-hidden="true">
+        <g class="orbit"><circle class="ring" cx="250" cy="250" r="210" stroke-dasharray="5 15"/><circle class="ring" cx="250" cy="250" r="175"/></g>
+        <path class="draw" pathLength="100" d="M116 154 C158 154 177 249 250 249 S335 348 391 348"/>
+        <g class="part"><path class="panel" d="M59 100 H230 Q245 100 245 115 V205 Q245 220 230 220 H134 L103 245 V220 H59 Q44 220 44 205 V115 Q44 100 59 100Z"/><path class="line" d="M75 140 H210 M75 169 H176"/></g>
+        <g class="pin"><path class="blue" d="M252 236 H431 Q446 236 446 251 V345 Q446 360 431 360 H380 L349 385 V360 H252 Q237 360 237 345 V251 Q237 236 252 236Z"/><path d="M273 276 H410 M273 307 H369" stroke="#fff" stroke-width="6" stroke-linecap="round"/></g>
+        <g class="part"><rect class="panel" x="86" y="302" width="102" height="116" rx="10"/><path class="line" d="M107 335 H165 M107 357 H165 M107 379 H146"/></g>
+      </svg></div>
+      <div class="index">03 / 04</div>
+    </section>
+
+    <section id="software" class="clip scene" data-start="16.5" data-duration="5.5" data-track-index="1">
+      <div class="brand"><span class="brand-mark">LR</span> LUCA RODRÍGUEZ</div>
+      <div class="copy">
+        <p class="category">Software a medida</p><h1>Ganale tiempo a las tareas repetitivas.</h1>
+        <p class="description">Digitalizá procesos y centralizá la gestión con herramientas adaptadas a tu negocio.</p>
+        <div class="action">Evaluar mi proceso</div>
+      </div>
+      <div class="art"><svg viewBox="0 0 500 500" aria-hidden="true">
+        <g class="orbit"><circle class="ring" cx="250" cy="250" r="210" stroke-dasharray="5 15"/><circle class="ring" cx="250" cy="250" r="175"/></g>
+        <path class="draw" pathLength="100" d="M116 160 H250 V250 H382 V337"/>
+        <g class="part"><rect class="panel" x="52" y="96" width="132" height="115" rx="12"/><path class="line" d="M77 128 H158 M77 151 H142 M77 174 H125"/></g>
+        <g class="pin"><rect class="blue" x="183" y="190" width="134" height="120" rx="14"/><path d="M224 250 L242 269 278 229" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+        <g class="part"><rect class="panel" x="325" y="297" width="125" height="115" rx="12"/><path class="line" d="M350 375 V352 M378 375 V330 M406 375 V314"/></g>
+      </svg></div>
+      <div class="index">04 / 04</div>
+    </section>
+
+    <section id="close" class="clip scene closing" data-start="22" data-duration="5.5" data-track-index="1">
+      <img class="closing-photo" src="assets/foto-acuerdo.png" alt="">
+      <div class="closing-shade"></div>
+      <div class="brand"><span class="brand-mark">LR</span> LUCA RODRÍGUEZ</div>
+      <div class="copy"><p class="category">Tu próximo proyecto</p><h1>Hablemos de tu negocio.</h1><p class="description">Diseñemos una solución digital para lo que necesitás.</p></div>
+    </section>
+    <div class="progress"></div>
+  </main>
+  <script src="assets/gsap.min.js"></script>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const timeline = gsap.timeline({ paused: true });
+    const scenes = ['presence', 'web', 'channels', 'software'];
+    scenes.forEach((id, index) => {
+      const start = index * 5.5;
+      const scope = '#' + id;
+      timeline.fromTo(scope + ' .copy > *', { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: .58, stagger: .12, ease: 'power3.out' }, start + .12);
+      timeline.fromTo(scope + ' .brand, ' + scope + ' .index', { opacity: 0 }, { opacity: 1, duration: .5 }, start + .12);
+      timeline.fromTo(scope + ' .orbit', { opacity: 0, rotation: -28, transformOrigin: '50% 50%' }, { opacity: 1, rotation: 18, duration: 5.15, ease: 'sine.inOut' }, start + .08);
+      timeline.fromTo(scope + ' .part', { opacity: 0, scale: .84, transformOrigin: '50% 50%' }, { opacity: 1, scale: 1, duration: .65, stagger: .16, ease: 'back.out(1.2)' }, start + .35);
+      timeline.fromTo(scope + ' .pin', { opacity: 0, y: -30, scale: .8, transformOrigin: '50% 50%' }, { opacity: 1, y: 0, scale: 1, duration: .7, ease: 'back.out(1.4)' }, start + .65);
+      timeline.fromTo(scope + ' .draw', { strokeDashoffset: 100 }, { strokeDashoffset: 0, duration: 1.5, ease: 'power2.inOut' }, start + .85);
+      timeline.to(scope + ' .copy, ' + scope + ' .art', { opacity: 0, y: -12, duration: .24, ease: 'power1.in' }, start + 5.25);
+    });
+    timeline.fromTo('#close .closing-photo', { scale: 1.06 }, { scale: 1, duration: 5.5, ease: 'sine.out' }, 22);
+    timeline.fromTo('#close .copy > *, #close .brand', { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: .65, stagger: .12, ease: 'power3.out' }, 22.25);
+    timeline.fromTo('.progress', { scaleX: 0 }, { scaleX: 1, duration: 27.5, ease: 'none' }, 0);
+    window.__timelines['featured-services'] = timeline;
+  </script>
+</body>
+</html>

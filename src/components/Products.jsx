@@ -1,6 +1,18 @@
 import CarouselModule from "react-multi-carousel";
+import "react-multi-carousel/lib/styles.css";
 import products from "../data/products-carousel.json";
 import "../css/Products.css";
+
+const Arrow = ({ onClick, direction }) => (
+    <button
+        type="button"
+        className={`products-arrow products-arrow-${direction}`}
+        onClick={onClick}
+        aria-label={direction === "left" ? "Proyecto anterior" : "Proyecto siguiente"}
+    >
+        {direction === "left" ? "‹" : "›"}
+    </button>
+);
 
 export const Products = () => {
     const responsive = {
@@ -21,20 +33,10 @@ export const Products = () => {
         }
     };
 
-    const Arrow = ({ onClick, direction }) => (
-        <button
-            type="button"
-            className={`products-arrow products-arrow-${direction}`}
-            onClick={onClick}
-            aria-label={direction === "left" ? "Proyecto anterior" : "Proyecto siguiente"}
-        >
-            {direction === "left" ? "‹" : "›"}
-        </button>
-    );
-    
     const Carousel = CarouselModule.default;
     return (
-        <section id="productos" className="mt-5" data-reveal>
+        <section id="productos" className="mt-5" aria-labelledby="projects-title" data-reveal>
+            <h2 id="projects-title" className="visually-hidden">Proyectos destacados</h2>
             <Carousel
                 responsive={responsive}
                 arrows
@@ -65,7 +67,7 @@ export const Products = () => {
 
                             <div className="product-overlay">
                                 <div className="product-content">
-                                    <h2>{product.title}</h2>
+                                    <h3>{product.title}</h3>
                                     <p>{product.body}</p>
 
                                     {

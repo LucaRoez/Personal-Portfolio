@@ -11,7 +11,7 @@ const serviceIcons = {
 };
 export const Services = ({ onWhatsAppContact  }) => {
   return (
-    <section id="servicios" className="py-0">
+    <section id="servicios">
       <Container>
         <header className="text-center mb-4" data-reveal>
           <h2>Soluciones digitales para tu negocio</h2>
@@ -29,9 +29,10 @@ export const Services = ({ onWhatsAppContact  }) => {
               <Col key={service.id}>
                 <Card className="h-100" data-reveal>
                   <Card.Body className="p-4 service-card">
-                    <span className="mb-3 ms-1 icon-container">
+                    <span className="icon-container" aria-hidden="true">
                       {Icon && <Icon size={32} className="service-icon" />}
                     </span>
+                    <p className="service-card__subtitle">{service.subtitle}</p>
                     <Card.Title as="h3">
                       {service.title}
                     </Card.Title>
@@ -42,6 +43,7 @@ export const Services = ({ onWhatsAppContact  }) => {
 
                     <a href="#contacto" onClick={() => onWhatsAppContact(service.linkMessage)}>
                       {service.btn}
+                      <ArrowUpRight size={17} aria-hidden="true" />
                     </a>
                   </Card.Body>
                 </Card>

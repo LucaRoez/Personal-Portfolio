@@ -1,30 +1,34 @@
 [
   {
     "id": 1,
-    "title": "Presencia digital",
-    "body": "Hacé que tus clientes encuentren tu negocio y sepan cómo contactarte.",
-    "btn": "Mejorar mi presencia →",
+    "subtitle": "Presencia digital",
+    "title": "Que tu negocio sea fácil de encontrar",
+    "body": "Mejorá tu presencia en Google para que tus clientes encuentren tu negocio, conozcan tus servicios y sepan cómo contactarte.",
+    "btn": "Mejorar mi presencia en Google",
     "linkMessage": "Quisiera mejorar la presencia digital de mi negocio. ¿Podrías contarme qué servicios ofrecés y cómo podemos empezar?"
   },
   {
     "id": 2,
-    "title": "Desarrollo web",
-    "body": "Mostrá tus servicios con una web profesional, rápida y adaptable a celulares.",
-    "btn": "Crear mi página web →",
+    "subtitle": "Desarrollo web",
+    "title": "Una web que genere consultas",
+    "body": "Presentá tu negocio con una web profesional, adaptable a celulares y diseñada para convertir visitantes en potenciales clientes.",
+    "btn": "Crear mi web comercial",
     "linkMessage": "Estoy interesado en crear una página web para mi negocio. ¿Podrías contarme cómo trabajás y qué opciones ofrecés?"
   },
   {
     "id": 3,
-    "title": "Canales de contacto y ventas",
-    "body": "Facilitá las consultas con WhatsApp Business, formularios y catálogos digitales.",
-    "btn": "Organizar mis canales →",
+    "subtitle": "Canales de contacto y ventas",
+    "title": "Más facilidad para consultar y comprar",
+    "body": "Conectá WhatsApp, formularios y catálogos digitales para que tus clientes encuentren lo que buscan y den el siguiente paso.",
+    "btn": "Optimizar mis canales de venta",
     "linkMessage": "Quisiera mejorar los canales de contacto y ventas de mi negocio. ¿Podrías asesorarme sobre las opciones disponibles?"
   },
   {
     "id": 4,
-    "title": "Software a medida",
-    "body": "Organizá clientes, presupuestos y tareas con herramientas adaptadas a tu negocio.",
-    "btn": "Consultar una solución →",
+    "subtitle": "Software a medida",
+    "title": "Menos tareas manuales, más tiempo",
+    "body": "Centralizá clientes, presupuestos y procesos con software adaptado a tu negocio para trabajar con mayor eficiencia.",
+    "btn": "Evaluar mi solución a medida",
     "linkMessage": "Necesito una solución de software para mejorar la gestión de mi negocio. ¿Podemos conversar sobre lo que necesito?"
   }
 ]

@@ -68,11 +68,11 @@ export const NavBar = () => {
       <Container fluid className="ps-1">
         <div className="identity-container">
           <div className="me-3 logo-container">
-            <img src={logo} alt="Luca Rodríguez" className="logo-img" />
+            <img src={logo} alt="" className="logo-img" />
           </div>
           <Navbar.Brand className="fw-semibold me-2 brand-text" href="/">Luca Rodríguez</Navbar.Brand>
         </div>
-        <Navbar.Brand className="w-500 ms-2 me-auto brand-description" href="/">DESARROLLO WEB · SOFTWARE · SOLUCIONES DIGITALES</Navbar.Brand>
+        <span className="navbar-brand w-500 ms-2 me-auto brand-description">DESARROLLO WEB · SOFTWARE · SOLUCIONES DIGITALES</span>
         <Navbar.Toggle ref={togglerRef} aria-controls="nav-body" />
         <Navbar.Collapse id="nav-body">
           <Nav className="ms-auto">
