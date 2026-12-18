@@ -35,8 +35,10 @@ export const Hero = () => {
   }, [text, deleting, optionIndex]);
 
   return (
-    <section id="home" className="hero" aria-label="Presentación">
+    <section id="home" className="hero" aria-label="Presentación" data-reveal>
       <div className="hero__layout">
+        <img className="hero__portrait" src={heroPhoto} alt="Retrato de Luca Rodríguez" />
+
         <div className="hero__copy">
           <h1 className="hero__headline">
             <span className="hero__lead">Hacé crecer tu negocio con</span>
@@ -47,12 +49,11 @@ export const Hero = () => {
           </h1>
           <div className="hero__actions">
             <a className="hero__cta" href="#contacto">
-              Solicitar presupuesto <ArrowUpRight size={18} strokeWidth={2} aria-hidden="true" />
+              <span className="hero__cta-label">Solicitar presupuesto</span>
+              <ArrowUpRight className="hero__cta-icon" size={22} strokeWidth={2} aria-hidden="true" />
             </a>
           </div>
         </div>
-
-        <img className="hero__portrait" src={heroPhoto} alt="Retrato de Luca Rodríguez" />
       </div>
     </section>
   );

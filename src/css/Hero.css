@@ -24,7 +24,6 @@
   align-items: flex-start;
   gap: clamp(4.5rem, 5vh, 6rem);
   position: relative;
-  z-index: 2;
   width: min(46%, 42rem);
   margin: 2rem 0 2rem clamp(2rem, 5vw, 5rem);
 }
@@ -38,7 +37,7 @@
   letter-spacing: -0.04em;
   line-height: 1.08;
   overflow-wrap: anywhere;
-  text-shadow: 0 2px 16px rgb(0 0 0 / 72%);
+  text-shadow: 0 2px 16px rgb(var(--rgb-neutral-black) / 72%);
 }
 
 .hero__lead,
@@ -48,24 +47,23 @@
 
 .hero__typed-line {
   min-height: 3.24em;
-  color: #C4F2CB;
+  color: var(--color-complementary);
 }
 
 .hero__typed-text {
-  color: #99BFF2;
+  color: var(--color-accent-bright);
 }
 
 .hero__cursor {
   display: inline-block;
   margin-left: 2px;
-  color: #C4F2CB;
+  color: var(--color-complementary);
   font-size: 0.8em;
   animation: hero-cursor-blink 1s step-end infinite;
 }
 
 .hero__portrait {
   position: absolute;
-  z-index: 1;
   right: -.3rem;
   bottom: 0;
   display: block;
@@ -84,17 +82,17 @@
 
 .hero__cta {
   display: inline-flex;
-  min-height: 2.85rem;
+  min-height: 3.85rem;
   align-items: center;
   justify-content: center;
-  gap: 0.65rem;
-  padding: 0.7rem 1.2rem;
-  border: 1px solid #C4F2CB;
-  background: linear-gradient(#C4F2CB, #C4F2CB) left / 0 100% no-repeat, transparent;
-  box-shadow: inset 0 0 0 1px rgb(8 3 38 / 14%);
+  gap: 0.75rem;
+  padding: 1rem 1.8rem;
+  border: 2px solid var(--color-complementary);
+  background: linear-gradient(var(--color-complementary), var(--color-complementary)) left / 0 100% no-repeat, rgb(var(--rgb-brand-navy) / 94%);
+  box-shadow: inset 0 0 0 1px rgb(var(--rgb-brand-navy) / 14%);
   color: var(--color-surface);
-  font-size: clamp(0.9rem, 1.1vw, 1rem);
-  font-weight: 650;
+  font-size: clamp(1.2rem, 1.45vw, 1.35rem);
+  font-weight: 700;
   text-align: center;
   text-decoration: none;
   transition: background-size 220ms ease, color 220ms ease, border-color 220ms ease, transform 140ms ease, box-shadow 220ms ease;
@@ -103,13 +101,13 @@
 .hero__cta:hover,
 .hero__cta:focus-visible {
   background-size: 100% 100%;
-  border-color: #C4F2CB;
+  border-color: var(--color-complementary);
   color: var(--color-primary);
 }
 
 .hero__cta:active {
   transform: translateY(1px) scale(0.985);
-  box-shadow: inset 0 2px 5px rgb(8 3 38 / 24%);
+  box-shadow: inset 0 2px 5px rgb(var(--rgb-brand-navy) / 24%);
 }
 
 @keyframes hero-background-drift {

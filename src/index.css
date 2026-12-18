@@ -1,21 +1,48 @@
-/* Paleta de marca: azul profundo, azul de acción y fondos neutros. */
+/* Tokens de color: marca, superficies, texto, bordes y capas translúcidas. */
 :root {
   color-scheme: light;
-  --color-primary: #080326;
-  --color-accent: #076DF2;
-  --color-accent-bright: #99BFF2;
-  --color-interactive: #04328C;
-  --color-complementary: #C4F2CB;
+  /* Marca */
+  --brand-navy-950: #080326;
+  --brand-blue-700: #04328C;
+  --brand-blue-600: #076DF2;
+  --brand-blue-300: #99BFF2;
+  --brand-mint-200: #C4F2CB;
 
-  --color-background: #F8FAFC;
-  --color-surface: #FFFFFF;
+  /* Neutros */
+  --neutral-white: #FFFFFF;
+  --neutral-50: #F8FAFC;
+  --neutral-100: #F1F5F9;
+  --neutral-150: #EEF2F7;
+  --neutral-300: #CBD5E1;
+  --neutral-400: #94A3B8;
+  --neutral-600: #475569;
+  --neutral-900: #172033;
 
-  --color-text: #080326;
-  --color-text-muted: #475569;
-  --color-text-on-dark: #F8FAFC;
+  /* Canales RGB para sombras, bordes y fondos con transparencia */
+  --rgb-brand-navy: 8 3 38;
+  --rgb-brand-blue: 7 109 242;
+  --rgb-neutral-white: 255 255 255;
+  --rgb-neutral-black: 0 0 0;
+  --rgb-neutral-border: 203 213 225;
 
-  --color-border: #CBD5E1;
-  --color-focus: #076DF2;
+  /* Roles semánticos */
+  --color-primary: var(--brand-navy-950);
+  --color-accent: var(--brand-blue-600);
+  --color-accent-bright: var(--brand-blue-300);
+  --color-interactive: var(--brand-blue-700);
+  --color-complementary: var(--brand-mint-200);
+  --color-background: var(--neutral-50);
+  --color-surface: var(--neutral-white);
+  --color-surface-muted: var(--neutral-100);
+  --color-surface-subtle: var(--neutral-150);
+  --color-text: var(--brand-navy-950);
+  --color-text-muted: var(--neutral-600);
+  --color-text-on-dark: var(--neutral-50);
+  --color-text-alert: var(--neutral-900);
+  --color-text-placeholder: var(--neutral-400);
+  --color-border: var(--neutral-300);
+  --color-border-strong: var(--neutral-400);
+  --color-focus: var(--brand-blue-600);
 
   font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
   font-synthesis: none;

@@ -1,5 +1,5 @@
 .contact-section {
-  background-color: #EEF2F7;
+  background-color: var(--color-surface-subtle);
 }
 
 .pane-container {
@@ -7,7 +7,7 @@
   border: 1px solid var(--color-border);
   border-radius: 0 !important;
   background-color: var(--color-surface);
-  box-shadow: 0 0.5rem 2rem rgb(8 3 38 / 7%);
+  box-shadow: 0 0.5rem 2rem rgb(var(--rgb-brand-navy) / 7%);
 }
 
 .contact-section h2 {
@@ -46,14 +46,19 @@
 .contact-section .form-control {
   min-height: 2.9rem;
   padding: 0.7rem 0.8rem;
-  border-color: #94A3B8;
+  border-color: var(--color-border-strong);
   border-radius: 0;
   color: var(--color-text);
 }
 
+.contact-section .form-control::placeholder {
+  color: var(--color-text-placeholder);
+  opacity: 1;
+}
+
 .contact-section .form-control:focus {
   border-color: var(--color-interactive);
-  box-shadow: 0 0 0 0.2rem rgb(7 109 242 / 18%);
+  box-shadow: 0 0 0 0.2rem rgb(var(--rgb-brand-blue) / 18%);
 }
 
 .contact-section textarea.form-control {
@@ -69,7 +74,7 @@
 
 .contact-section button[type="submit"]:active {
   transform: translateY(1px) scale(0.99);
-  box-shadow: inset 0 2px 4px rgb(8 3 38 / 20%);
+  box-shadow: inset 0 2px 4px rgb(var(--rgb-brand-navy) / 20%);
 }
 
 .contact-section .row.d-flex > .btn {
@@ -77,5 +82,5 @@
 }
 
 .contact-section .alert {
-  color: #172033;
+  color: var(--color-text-alert);
 }

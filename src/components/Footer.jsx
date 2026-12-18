@@ -22,7 +22,7 @@ export const Footer = () => {
   const whatsappUrl = getWhatsAppLink();
 
   return (
-    <section id="footer" className="site-footer" aria-label="Información de contacto y navegación">
+    <section id="footer" className="site-footer" aria-label="Información de contacto y navegación" data-reveal>
       <div className="site-footer__main">
         <div className="site-footer__brand">
           <a className="site-footer__name" href="#home">Luca Rodríguez</a>

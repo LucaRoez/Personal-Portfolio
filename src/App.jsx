@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import './App.css';
 
 import NavBar from './components/NavBar';
@@ -11,6 +11,29 @@ import Products from "./components/Products";
 
 function App() {
     const [contactRequest, setContactRequest] = useState(null);
+
+    useEffect(() => {
+        const revealItems = document.querySelectorAll("[data-reveal]");
+
+        if (!("IntersectionObserver" in window)) {
+            revealItems.forEach((item) => item.classList.add("is-revealed"));
+            return undefined;
+        }
+
+        revealItems.forEach((item) => item.classList.add("reveal-ready"));
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("is-revealed");
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.01 });
+
+        revealItems.forEach((item) => observer.observe(item));
+        return () => observer.disconnect();
+    }, []);
 
     // enlace entre los híper-vínculos del componente Services con el formulario en Contact
     const handleWhatsAppContact = (message) => setContactRequest({ message });

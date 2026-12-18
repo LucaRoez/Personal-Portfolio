@@ -9,6 +9,47 @@
   width: 100%;
 }
 
+.featured-services__carousel .react-multiple-carousel__arrow {
+  display: grid;
+  width: clamp(3.25rem, 4vw, 3.75rem);
+  height: clamp(3.25rem, 4vw, 3.75rem);
+  min-width: clamp(3.25rem, 4vw, 3.75rem);
+  min-height: clamp(3.25rem, 4vw, 3.75rem);
+  place-items: center;
+  border: 0;
+  border-radius: 35px;
+  background: rgb(var(--rgb-neutral-black) / 50%);
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.featured-services__carousel .react-multiple-carousel__arrow::before {
+  color: var(--color-surface);
+  font-size: clamp(1.75rem, 2.3vw, 2rem);
+  line-height: 1;
+}
+
+.featured-services__carousel .react-multiple-carousel__arrow--left {
+  left: clamp(1rem, 3vw, 2.5rem);
+}
+
+.featured-services__carousel .react-multiple-carousel__arrow--right {
+  right: clamp(1rem, 3vw, 2.5rem);
+}
+
+.featured-services__carousel .react-multiple-carousel__arrow:hover,
+.featured-services__carousel .react-multiple-carousel__arrow:focus-visible {
+  background: rgb(var(--rgb-neutral-black) / 80%);
+}
+
+.featured-services__carousel .react-multiple-carousel__arrow:focus-visible {
+  outline: 3px solid var(--color-surface);
+  outline-offset: 3px;
+}
+
+.featured-services__carousel .react-multiple-carousel__arrow:active {
+  transform: scale(0.96);
+}
+
 .featured-services__slide {
   position: relative;
   display: flex;
@@ -24,7 +65,7 @@
   height: clamp(32rem, 50vw, 46rem);
   margin: 0;
   border: 0;
-  background-color: #F1F5F9;
+  background-color: var(--color-surface-muted);
   object-fit: cover;
   animation: featured-image-arrive 600ms ease-out both;
 }
@@ -37,8 +78,8 @@
   left: clamp(1.25rem, 6vw, 6rem);
   width: min(calc(100% - 2.5rem), 48rem);
   padding: clamp(1.25rem, 3vw, 2rem);
-  border-left: 3px solid #99BFF2;
-  background: linear-gradient(90deg, rgb(8 3 38 / 94%), rgb(8 3 38 / 78%));
+  border-left: 3px solid var(--color-accent-bright);
+  background: linear-gradient(90deg, rgb(var(--rgb-brand-navy) / 94%), rgb(var(--rgb-brand-navy) / 78%));
   text-align: left;
 }
 
@@ -52,9 +93,34 @@
 
 .featured-services__description {
   margin: 0;
-  color: #F8FAFC;
+  color: var(--color-text-on-dark);
   font-size: clamp(1rem, 1.4vw, 1.15rem);
   line-height: 1.7;
+}
+
+.featured-services__cta {
+  display: inline-flex;
+  min-height: 2.8rem;
+  align-items: center;
+  margin-top: 1.25rem;
+  padding: 0.65rem 1rem;
+  border: 1px solid var(--color-accent-bright);
+  background: linear-gradient(var(--color-accent-bright), var(--color-accent-bright)) left / 0 100% no-repeat, transparent;
+  color: var(--color-surface);
+  font-size: 0.95rem;
+  font-weight: 650;
+  text-decoration: none;
+  transition: background-size 200ms ease, color 200ms ease, transform 140ms ease;
+}
+
+.featured-services__cta:hover,
+.featured-services__cta:focus-visible {
+  background-size: 100% 100%;
+  color: var(--color-primary);
+}
+
+.featured-services__cta:active {
+  transform: translateY(1px) scale(0.985);
 }
 
 @keyframes featured-image-arrive {
@@ -63,6 +129,25 @@
 }
 
 @media (max-width: 767.98px) {
+  .featured-services__carousel .react-multiple-carousel__arrow {
+    width: 3rem;
+    height: 3rem;
+    min-width: 3rem;
+    min-height: 3rem;
+  }
+
+  .featured-services__carousel .react-multiple-carousel__arrow::before {
+    font-size: 1.65rem;
+  }
+
+  .featured-services__carousel .react-multiple-carousel__arrow--left {
+    left: 0.65rem;
+  }
+
+  .featured-services__carousel .react-multiple-carousel__arrow--right {
+    right: 0.65rem;
+  }
+
   .featured-services__image {
     height: clamp(24rem, 100vw, 36rem);
   }
@@ -84,10 +169,24 @@
     font-size: 0.95rem;
     line-height: 1.5;
   }
+
+  .featured-services__cta {
+    min-height: 2.65rem;
+    margin-top: 0.9rem;
+    font-size: 0.9rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .featured-services__carousel .react-multiple-carousel__arrow {
+    transition: none;
+  }
+
   .featured-services__image {
     animation: none;
+  }
+
+  .featured-services__cta {
+    transition: none;
   }
 }

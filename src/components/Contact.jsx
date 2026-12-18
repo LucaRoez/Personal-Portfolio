@@ -91,7 +91,7 @@ export const Contact = ({ contactRequest }) => {
     };
 
     return (
-        <section id="contacto" className="contact-section py-5">
+        <section id="contacto" className="contact-section py-5" data-reveal>
             <Container>
                 <Row className="justify-content-center">
                     <Col xs={12} md={10} lg={8} className="pane-container rounded-2 pb-3 pt-2">

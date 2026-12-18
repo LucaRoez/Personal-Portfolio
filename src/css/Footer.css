@@ -16,7 +16,7 @@
 .site-footer__name {
   display: inline-block;
   margin-bottom: 0.65rem;
-  color: #99BFF2;
+  color: var(--color-accent-bright);
   font-size: 1.5rem;
   font-weight: 750;
   letter-spacing: -0.02em;
@@ -25,7 +25,7 @@
 
 .site-footer__specialty {
   margin: 0 0 0.8rem;
-  color: #C4F2CB;
+  color: var(--color-complementary);
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -35,7 +35,7 @@
 .site-footer__summary {
   max-width: 28rem;
   margin: 0;
-  color: #CBD5E1;
+  color: var(--color-border);
   line-height: 1.7;
 }
 
@@ -59,7 +59,7 @@
   min-height: 2rem;
   align-items: center;
   gap: 0.65rem;
-  color: #CBD5E1;
+  color: var(--color-border);
   font-size: 0.95rem;
   text-decoration: none;
   text-underline-offset: 0.2em;
@@ -68,7 +68,7 @@
 
 .site-footer__link svg {
   flex: 0 0 auto;
-  color: #99BFF2;
+  color: var(--color-accent-bright);
 }
 
 .site-footer__link:hover,
@@ -93,8 +93,8 @@
   gap: 1rem;
   margin-inline: auto;
   padding-top: 1rem;
-  border-top: 1px solid rgb(203 213 225 / 28%);
-  color: #CBD5E1;
+  border-top: 1px solid rgb(var(--rgb-neutral-border) / 28%);
+  color: var(--color-border);
 }
 
 .site-footer__bottom small {
@@ -102,7 +102,7 @@
 }
 
 .site-footer__back-to-top {
-  color: #99BFF2;
+  color: var(--color-accent-bright);
   font-size: 0.85rem;
   text-decoration: none;
   text-underline-offset: 0.2em;

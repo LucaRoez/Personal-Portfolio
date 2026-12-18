@@ -13,7 +13,7 @@ export const Services = ({ onWhatsAppContact  }) => {
   return (
     <section id="servicios" className="py-0">
       <Container>
-        <header className="text-center mb-4">
+        <header className="text-center mb-4" data-reveal>
           <h2>Soluciones digitales para tu negocio</h2>
           <p>
             Desarrollo web y software adaptado
@@ -27,7 +27,7 @@ export const Services = ({ onWhatsAppContact  }) => {
 
             return (
               <Col key={service.id}>
-                <Card className="h-100">
+                <Card className="h-100" data-reveal>
                   <Card.Body className="p-4 service-card">
                     <span className="mb-3 ms-1 icon-container">
                       {Icon && <Icon size={32} className="service-icon" />}
@@ -50,7 +50,7 @@ export const Services = ({ onWhatsAppContact  }) => {
           })}
         </Row>
         <Row className="mx-4">
-          <Col xs={12} xl={9} className="last-service-message p-4 mt-4 rounded-4">
+          <Col xs={12} xl={9} className="last-service-message p-4 mt-4 rounded-4" data-reveal>
             <h3>¿No sabés qué solución necesitás?</h3>
             <p>Contame qué querés mejorar en tu negocio y evaluamos las opciones.</p>
             <a className="service-contact-link p-2 px-3 rounded-2" href="#contacto">Consultar por mi proyecto <ArrowUpRight size={14} className="mb-1" /></a>

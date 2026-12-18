@@ -19,14 +19,15 @@ const carouselBreakpoints = {
 const Carousel = CarouselModule.default;
 
 export const Banner = () => (
-  <section className="featured-services" aria-label="Servicios destacados">
+  <section className="featured-services" aria-label="Servicios destacados" data-reveal>
     <Container fluid className="px-0">
         <Row className="g-0">
             <Col xs={12} className="px-0">
                 <Carousel
                     responsive={carouselBreakpoints}
                     infinite
-                    autoPlay={false}
+                    autoPlay={true}
+                    interval={6000}
                     swipeable
                     draggable
                     className="featured-services__carousel"
@@ -51,6 +52,9 @@ export const Banner = () => (
                             <div className="featured-services__copy">
                                 <h2 className="featured-services__title">{service.title}</h2>
                                 <p className="featured-services__description">{service.body}</p>
+                                <a className="featured-services__cta" href="#contacto">
+                                  {service.btn}
+                                </a>
                             </div>
                             </article>
                         );

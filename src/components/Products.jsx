@@ -34,7 +34,7 @@ export const Products = () => {
     
     const Carousel = CarouselModule.default;
     return (
-        <section id="productos" className="mt-5">
+        <section id="productos" className="mt-5" data-reveal>
             <Carousel
                 responsive={responsive}
                 arrows

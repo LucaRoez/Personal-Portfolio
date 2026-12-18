@@ -3,7 +3,7 @@ import Nav from 'react-bootstrap/Nav';
 import Navbar from 'react-bootstrap/Navbar';
 import { useRef, useState, useEffect } from 'react';
 import "../css/NavBar.css";
-import logo from "../assets/logo-dark.png";
+import logo from "../assets/logo-new-dark-large.png";
 
 export const NavBar = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -67,8 +67,8 @@ export const NavBar = () => {
     >
       <Container fluid className="ps-1">
         <div className="identity-container">
-          <div className="mt-1 me-3 logo-container">
-            <img src={logo} alt="logo" className="logo-img" />
+          <div className="me-3 logo-container">
+            <img src={logo} alt="Luca Rodríguez" className="logo-img" />
           </div>
           <Navbar.Brand className="fw-semibold me-2 brand-text" href="/">Luca Rodríguez</Navbar.Brand>
         </div>
