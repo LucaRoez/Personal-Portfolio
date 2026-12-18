@@ -1,0 +1,61 @@
+import { useEffect, useState } from "react";
+import { ArrowUpRight } from "react-bootstrap-icons";
+import heroPhoto from "../assets/hero-photo.png";
+import options from "../data/texto-banner.json";
+import "../css/Hero.css";
+
+export const Hero = () => {
+  const [optionIndex, setOptionIndex] = useState(0);
+  const [deleting, setDeleting] = useState(false);
+  const [text, setText] = useState("");
+
+  useEffect(() => {
+    if (options.length === 0) return undefined;
+
+    const currentOption = options[optionIndex % options.length];
+    const typingSpeed = deleting ? 40 : 80;
+    const delay = !deleting && text === currentOption
+      ? 2300
+      : deleting && text === ""
+        ? 300
+        : typingSpeed;
+
+    const timeout = setTimeout(() => {
+      if (!deleting && text === currentOption) {
+        setDeleting(true);
+      } else if (deleting && text === "") {
+        setDeleting(false);
+        setOptionIndex((index) => (index + 1) % options.length);
+      } else {
+        setText(currentOption.substring(0, text.length + (deleting ? -1 : 1)));
+      }
+    }, delay);
+
+    return () => clearTimeout(timeout);
+  }, [text, deleting, optionIndex]);
+
+  return (
+    <section id="home" className="hero" aria-label="Presentación">
+      <div className="hero__layout">
+        <div className="hero__copy">
+          <h1 className="hero__headline">
+            <span className="hero__lead">Hacé crecer tu negocio con</span>
+            <span className="hero__typed-line" aria-live="off">
+              <span className="hero__typed-text">{text}</span>
+              <span className="hero__cursor" aria-hidden="true">_</span>
+            </span>
+          </h1>
+          <div className="hero__actions">
+            <a className="hero__cta" href="#contacto">
+              Solicitar presupuesto <ArrowUpRight size={18} strokeWidth={2} aria-hidden="true" />
+            </a>
+          </div>
+        </div>
+
+        <img className="hero__portrait" src={heroPhoto} alt="Retrato de Luca Rodríguez" />
+      </div>
+    </section>
+  );
+};
+
+export default Hero;

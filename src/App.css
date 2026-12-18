@@ -5,26 +5,30 @@
 }
 
 main {
-  margin-top: 4.2rem;
+  margin-top: 4.75rem;
 }
 
 section {
   margin: 0 auto;
+  scroll-margin-top: 5rem;
 }
 
 .site-eyebrow {
   display: flex;
 }
 .site-eyebrow h1 {
-  font-size: 1em;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+  font-size: 1px;
   font-weight: 500;
   color: var(--color-text-muted);
   text-decoration: none;
 }
 
-#home {
-  scroll-margin-top: 6rem;
-}
-#servicios, #contacto {
-  scroll-margin-top: 4.5rem;
-}

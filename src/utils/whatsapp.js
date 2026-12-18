@@ -1,5 +1,5 @@
-const WHATSAPP_NUMBER = "595994740466";
+import contactData from "../data/contact-data.json";
 
 export function getWhatsAppLink(message = "Hola, quisiera consultar sobre sus servicios de desarrollo web y software.") {
-  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+  return `https://wa.me/${contactData.whatsapp}?text=${encodeURIComponent(message)}`;
 }

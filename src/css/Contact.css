@@ -1,31 +1,81 @@
 .contact-section {
-    background-color: #f3f5f7;
+  background-color: #EEF2F7;
 }
 
 .pane-container {
-    background-color: var(--color-surface);
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  border: 1px solid var(--color-border);
+  border-radius: 0 !important;
+  background-color: var(--color-surface);
+  box-shadow: 0 0.5rem 2rem rgb(8 3 38 / 7%);
 }
 
-.contact-card {
-    background-color: #ffffff;
-    border-radius: 1rem;
-    box-shadow: 0 8px 30px rgb(0 0 0 / 8%);
+.contact-section h2 {
+  color: var(--color-text);
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 750;
 }
 
-.contact-card h2 {
-    font-weight: 700;
+.contact-section .nav-tabs {
+  border-bottom-color: var(--color-border);
 }
 
-.contact-card .form-control {
-    padding: 0.75rem;
+.contact-section .nav-tabs .nav-link {
+  min-height: 2.8rem;
+  border-color: transparent;
+  border-radius: 0;
+  color: var(--color-interactive);
+  font-weight: 650;
 }
 
-.contact-card .form-control:focus {
-    border-color: #758f97;
-    box-shadow: 0 0 0 0.2rem rgb(117 143 151 / 20%);
+.contact-section .nav-tabs .nav-link:hover {
+  border-color: var(--color-border);
 }
 
-.contact-card button {
-    padding: 0.75rem 1rem;
-    font-weight: 600;
+.contact-section .nav-tabs .nav-link.active {
+  border-color: var(--color-border) var(--color-border) var(--color-surface);
+  color: var(--color-primary);
+}
+
+.contact-section .form-label {
+  margin-bottom: 0.4rem;
+  color: var(--color-text);
+  font-weight: 650;
+}
+
+.contact-section .form-control {
+  min-height: 2.9rem;
+  padding: 0.7rem 0.8rem;
+  border-color: #94A3B8;
+  border-radius: 0;
+  color: var(--color-text);
+}
+
+.contact-section .form-control:focus {
+  border-color: var(--color-interactive);
+  box-shadow: 0 0 0 0.2rem rgb(7 109 242 / 18%);
+}
+
+.contact-section textarea.form-control {
+  min-height: 8rem;
+}
+
+.contact-section button[type="submit"] {
+  min-height: 2.7rem;
+  border-radius: 0;
+  font-size: 0.95rem;
+  font-weight: 650;
+}
+
+.contact-section button[type="submit"]:active {
+  transform: translateY(1px) scale(0.99);
+  box-shadow: inset 0 2px 4px rgb(8 3 38 / 20%);
+}
+
+.contact-section .row.d-flex > .btn {
+  width: 100%;
+}
+
+.contact-section .alert {
+  color: #172033;
 }

@@ -6,7 +6,7 @@
         "src": "presencia-digital.jpg",
         "alt": "presencia digital",
         "btn": "Mejorar mi presencia digital →",
-        "objectPosition": ""
+        "objectPosition": "center 52%"
     },
     {
         "id": 2,
@@ -15,7 +15,7 @@
         "src": "desarrollo-web.jpg",
         "alt": "desarrollo web",
         "btn": "Crear mi página web →",
-        "objectPosition": "center 56%"
+        "objectPosition": "center 62%"
     },
     {
         "id": 3,
@@ -24,7 +24,7 @@
         "src": "canales-comerciales.jpg",
         "alt": "canales comerciales",
         "btn": "Organizar mis canales →",
-        "objectPosition": ""
+        "objectPosition": "center 52%"
     },
     {
         "id": 4,
@@ -33,6 +33,6 @@
         "src": "software-a-medida.jpg",
         "alt": "software a medida",
         "btn": "Explorar soluciones a medida →",
-        "objectPosition": "center 16%"
+        "objectPosition": "center 60%"
     }
 ]

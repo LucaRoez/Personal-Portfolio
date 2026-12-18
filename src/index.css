@@ -1,51 +1,62 @@
-/* Configuración Personal y Paleta de Colores */
-
+/* Paleta de marca: azul profundo, azul de acción y fondos neutros. */
 :root {
-  /* Marca */
-  --color-primary: #101828;
-  --color-accent: #00E5C3;
-  --color-accent-bright: #00fff2;
-  --color-interactive: #00AFA5;
+  color-scheme: light;
+  --color-primary: #080326;
+  --color-accent: #076DF2;
+  --color-accent-bright: #99BFF2;
+  --color-interactive: #04328C;
+  --color-complementary: #C4F2CB;
 
-  /* Fondos */
   --color-background: #F8FAFC;
   --color-surface: #FFFFFF;
 
-  /* Texto */
-  --color-text: #1E293B;
-  --color-text-muted: #64748B;
+  --color-text: #080326;
+  --color-text-muted: #475569;
+  --color-text-on-dark: #F8FAFC;
 
-  /* Bordes */
-  --color-border: #334155;
+  --color-border: #CBD5E1;
+  --color-focus: #076DF2;
 
-  /* Estados */
-  --color-focus: #0B1220;
-
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 
   background-color: var(--color-background);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
+  min-width: 320px;
+  margin: 0;
   background-color: var(--color-background);
   color: var(--color-text);
+  line-height: 1.6;
 }
 
-.btn-primary {
-  background-color: var(--color-interactive);
-  border-color: var(--color-interactive);
-  color: var(--color-surface);
-}
-
-.btn-primary:hover {
-  background-color: var(--color-primary);
-  border-color: var(--color-primary);
+button,
+input,
+textarea,
+select {
+  font: inherit;
 }
 
 h1, h2, h3, h4, h5, h6 {
   color: var(--color-text);
+  line-height: 1.2;
 }
 
-p, span {
+p {
   color: var(--color-text-muted);
 }
 
@@ -55,4 +66,37 @@ a {
 
 a:hover {
   color: var(--color-primary);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+.btn-primary {
+  background-color: var(--color-interactive);
+  border-color: var(--color-interactive);
+  color: var(--color-surface);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-surface);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

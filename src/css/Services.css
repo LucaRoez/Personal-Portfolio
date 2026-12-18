@@ -1,41 +1,157 @@
+#servicios {
+  padding-block: clamp(3rem, 7vw, 5.5rem);
+}
+
+#servicios > .container > header {
+  max-width: 48rem;
+  margin-inline: auto;
+}
+
+#servicios > .container > header h2 {
+  margin-bottom: 0.8rem;
+  font-size: clamp(1.8rem, 4vw, 2.65rem);
+  font-weight: 750;
+  letter-spacing: -0.03em;
+}
+
+#servicios > .container > header p {
+  font-size: 1.1rem;
+}
+
+#servicios .card {
+  border: 1px solid var(--color-border);
+  border-radius: 0;
+  background-color: var(--color-surface);
+  box-shadow: 0 0.2rem 0.8rem rgb(8 3 38 / 5%);
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+#servicios .card:hover {
+  border-color: var(--color-interactive);
+  box-shadow: 0 0.45rem 1.1rem rgb(8 3 38 / 10%);
+}
+
+.service-card {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
 .icon-container {
-  background-color: var(--color-primary);
   display: inline-flex;
-  padding: .8rem;
   align-items: center;
   justify-content: center;
-  border-radius: 0.75rem;
-  border: .15rem solid var(--color-interactive);
+  padding: 0.8rem;
+  border: 1px solid var(--color-primary);
+  border-radius: 0;
+  background-color: var(--color-primary);
 }
 
 .service-icon {
-  color: var(--color-accent);
   margin: 0;
+  color: #99BFF2;
+}
+
+.service-card .card-title {
+  color: var(--color-text);
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.service-card .card-text {
+  flex: 1;
+  color: var(--color-text-muted);
+}
+
+.service-card a {
+  align-self: flex-start;
+  display: inline-flex;
+  min-height: 2.7rem;
+  align-items: center;
+  padding: 0.55rem 0.85rem;
+  border: 1px solid var(--color-interactive);
+  border-radius: 0;
+  background: linear-gradient(var(--color-interactive), var(--color-interactive)) left / 0 100% no-repeat, var(--color-surface);
+  color: var(--color-interactive);
+  font-size: 0.95rem;
+  font-weight: 650;
+  text-underline-offset: 0.2em;
+  text-decoration: none;
+  transition: background-size 220ms ease, color 220ms ease, transform 140ms ease;
+}
+
+.service-card a:hover,
+.service-card a:focus-visible {
+  background-size: 100% 100%;
+  color: var(--color-surface);
+}
+
+.service-card a:active {
+  transform: translateY(1px) scale(0.985);
+}
+
+.last-service-message {
+  margin-inline: auto;
+  border: 1px solid var(--color-primary);
+  border-radius: 0 !important;
+  background-color: var(--color-primary);
+}
+
+.last-service-message h3 {
+  color: var(--color-surface);
+  font-size: clamp(1.35rem, 3vw, 1.8rem);
+}
+
+.last-service-message p {
+  color: var(--color-text-on-dark);
+}
+
+.last-service-message .service-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.7rem;
+  padding: 0.65rem 1rem !important;
+  border: 1px solid #99BFF2;
+  border-radius: 0;
+  background: linear-gradient(#99BFF2, #99BFF2) left / 0 100% no-repeat, transparent;
+  color: #F8FAFC;
+  font-size: 0.95rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.last-service-message .service-contact-link:hover {
+  background-size: 100% 100%;
+  border-color: #C4F2CB;
+  color: var(--color-primary);
+}
+
+.last-service-message .service-contact-link:active {
+  transform: translateY(1px) scale(0.985);
+}
+
+.last-service-message .service-contact-link:focus-visible {
+  background-size: 100% 100%;
+  color: var(--color-primary);
 }
 
 @media (max-width: 768px) {
   .service-card {
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
+    align-items: flex-start;
+  }
+
+  #servicios > .container > .row:last-child {
+    margin-inline: 0 !important;
   }
 }
 
-.last-service-message {
-  background-color: var(--color-primary);
-
-  h3 {
-    color: var(--color-surface);
-  }
-  p {
-    color: var(--color-background);
-  }
-
-  button {
-    background-color: var(--color-accent);
-    color: var(--color-focus);
-    border-color: var(--color-interactive);
-    font-weight: 500;
+@media (prefers-reduced-motion: reduce) {
+  #servicios .card,
+  .service-card a,
+  .last-service-message .service-contact-link {
+    transition: none;
   }
 }

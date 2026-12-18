@@ -107,14 +107,14 @@ export const Contact = ({ contactRequest }) => {
                             <Nav variant="tabs" className="mb-4">
                                 <Nav.Item>
                                     <Nav.Link eventKey="gmail">
-                                        <EnvelopeAtFill className="mb-1 me-1" size={21} color="#3a4fda"/>
+                                        <EnvelopeAtFill className="mb-1 me-1" size={21} color="#04328C" aria-hidden="true" />
                                         Gmail
                                     </Nav.Link>
                                 </Nav.Item>
 
                                 <Nav.Item>
                                     <Nav.Link eventKey="whatsapp">
-                                        <Whatsapp className="mb-1 me-1" size={22} color="#25D366"/>
+                                        <Whatsapp className="mb-1 me-1" size={22} color="#147A3D" aria-hidden="true" />
                                         WhatsApp
                                     </Nav.Link>
                                 </Nav.Item>
